@@ -21440,62 +21440,117 @@
    "t": "SNDK",
    "k": "pm_down",
    "p": 89.95
+  },
+  {
+   "d": "2026-12-18",
+   "t": "LEN",
+   "k": "intra_low",
+   "p": 63.49
+  },
+  {
+   "d": "2026-12-18",
+   "t": "RDDT",
+   "k": "intra_up",
+   "p": 108.58
+  },
+  {
+   "d": "2026-12-18",
+   "t": "SNDK",
+   "k": "intra_down",
+   "p": 89.02
+  },
+  {
+   "d": "2026-12-18",
+   "t": "MU",
+   "k": "intra_down",
+   "p": 797.75
+  },
+  {
+   "d": "2026-12-18",
+   "t": "APP",
+   "k": "intra_up",
+   "p": 482.3276
+  },
+  {
+   "d": "2026-12-18",
+   "t": "CCL",
+   "k": "intra_up",
+   "p": 31.3601
+  },
+  {
+   "d": "2026-12-18",
+   "t": "CHTR",
+   "k": "intra_up",
+   "p": 184.66
+  },
+  {
+   "d": "2026-12-18",
+   "t": "RCL",
+   "k": "intra_up",
+   "p": 327.0
+  },
+  {
+   "d": "2026-12-18",
+   "t": "DRI",
+   "k": "intra_up",
+   "p": 246.41
+  },
+  {
+   "d": "2026-12-18",
+   "t": "NCLH",
+   "k": "intra_up",
+   "p": 19.4114
+  },
+  {
+   "d": "2026-12-18",
+   "t": "CRWD",
+   "k": "intra_up",
+   "p": 254.7968
+  },
+  {
+   "d": "2026-12-18",
+   "t": "AXON",
+   "k": "intra_up",
+   "p": 437.78
+  },
+  {
+   "d": "2026-12-18",
+   "t": "AKAM",
+   "k": "intra_up",
+   "p": 118.305
+  },
+  {
+   "d": "2026-12-18",
+   "t": "MOS",
+   "k": "intra_up",
+   "p": 21.685
+  },
+  {
+   "d": "2026-12-18",
+   "t": "FTNT",
+   "k": "intra_up",
+   "p": 188.61
   }
  ],
  "pm_date": "2026-12-18",
  "intraday": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "tickers": [
-   "ADI",
-   "AMAT",
-   "AMD",
-   "ANET",
-   "APO",
-   "AVGO",
+   "AKAM",
+   "APP",
    "AXON",
-   "BE",
-   "CDNS",
-   "CEG",
-   "CIEN",
-   "COHR",
-   "COIN",
-   "DDOG",
-   "DELL",
-   "ECHO",
-   "FIX",
-   "FLEX",
-   "GLW",
-   "HOOD",
-   "HPE",
-   "IBKR",
-   "INTC",
-   "JBL",
-   "KLAC",
+   "CCL",
+   "CHTR",
+   "CRWD",
+   "DRI",
+   "FTNT",
    "LEN",
-   "LITE",
-   "LRCX",
-   "MCHP",
-   "MGM",
-   "MPWR",
-   "MRNA",
-   "MRVL",
-   "NTAP",
-   "NVDA",
-   "NXPI",
-   "ON",
-   "ORCL",
-   "PLTR",
-   "PWR",
-   "QCOM",
-   "SKYD",
-   "SMCI",
-   "SNDK",
-   "STX",
-   "TER",
-   "TPL",
-   "TXN",
-   "VRT",
-   "WDC"
+   "MOS",
+   "MU",
+   "NCLH",
+   "RCL",
+   "RDDT",
+   "SNDK"
   ]
  }
 }
