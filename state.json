@@ -1,16 +1,5 @@
 {
  "seen_form4": [
-  "0001577526-26-000204",
-  "0001193125-26-498036",
-  "0001193125-26-498034",
-  "0001193125-26-498030",
-  "0001856365-26-000126",
-  "0001193125-26-498028",
-  "0001193125-26-498025",
-  "0001547959-26-000020",
-  "0001903596-26-000457",
-  "0001193125-26-498018",
-  "0002167276-26-000004",
   "0001213900-26-129839",
   "0001183010-26-000084",
   "0001225208-26-009674",
@@ -5999,105 +5988,20 @@
   "0001214659-26-015712",
   "0001214659-26-015717",
   "0001214659-26-015715",
-  "0001214659-26-015713"
+  "0001214659-26-015713",
+  "0001193125-26-507190",
+  "0002144320-26-000004",
+  "0001601806-26-000009",
+  "0001601805-26-000009",
+  "0001104659-26-140238",
+  "0000904290-26-000013",
+  "0001193125-26-507180",
+  "0001193125-26-507179",
+  "0001573338-26-000023",
+  "0001664898-26-000006",
+  "0001193125-26-507174"
  ],
  "recent_buys": [
-  {
-   "ticker": "FSBC",
-   "owner": "Perry-Smith Robert Truxtun",
-   "value": 197450.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "LEE",
-   "owner": "Hoffmann David Henry",
-   "value": 246456.42,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "CCB",
-   "owner": "HOVDE STEVEN D",
-   "value": 119268.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "MXF",
-   "owner": "Saba Capital Management, L.P.",
-   "value": 145927.34999999998,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "NTB",
-   "owner": "Lynch Mark T",
-   "value": 105000.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "ECF",
-   "owner": "Saba Capital Management, L.P.",
-   "value": 198566.34,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "NONE",
-   "owner": "Silver Point Capital, L.P. & MULE EDWARD A & O'Shea Robert J",
-   "value": 10089000.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "GRCE",
-   "owner": "Opaleye Management Inc.",
-   "value": 128383.2018,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "TMS",
-   "owner": "Shiiba Kevin Rikio",
-   "value": 132965.82,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "ARKR",
-   "owner": "SATTERFIELD THOMAS A JR",
-   "value": 324657.18,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "XBP",
-   "owner": "Gates Capital Management, Inc. & Gates Capital Management, L.P. & Gates Capital Management GP, LLC & Gates Jeffrey L",
-   "value": 1185062.2877999998,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "SAMG",
-   "owner": "Equinox Partners Investment Management LLC & EQUINOX PARTNERS LP",
-   "value": 462390.63,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "CBIO",
-   "owner": "Fairmount Funds Management LLC & Fairmount Healthcare Fund II L.P. & Kiselak Tomas & Harwin Peter Evan",
-   "value": 9999990.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "WHD",
-   "owner": "Rosenthal Gary L",
-   "value": 821612.22,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "RIG",
-   "owner": "Mohn Frederik Wilhelm",
-   "value": 4890000.0,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
-  {
-   "ticker": "TEAM",
-   "owner": "Cannon-Brookes Michael",
-   "value": 1857097.0385,
-   "at": "2026-12-09T04:13:48.946439+00:00"
-  },
   {
    "ticker": "BULL",
    "owner": "Wang Anquan",
@@ -7447,6 +7351,24 @@
    "owner": "Cannon-Brookes Michael",
    "value": 1734631.504,
    "at": "2026-12-23T02:42:27.087346+00:00"
+  },
+  {
+   "ticker": "CMCT",
+   "owner": "Kuba Shaul",
+   "value": 2553932.0796,
+   "at": "2026-12-23T09:31:55.839874+00:00"
+  },
+  {
+   "ticker": "CMCT",
+   "owner": "Shemesh Avraham",
+   "value": 2553932.0796,
+   "at": "2026-12-23T09:31:55.839874+00:00"
+  },
+  {
+   "ticker": "CMCT",
+   "owner": "RESSLER RICHARD S",
+   "value": 2553932.0796,
+   "at": "2026-12-23T09:31:55.839874+00:00"
   }
  ],
  "seen_watch": {
@@ -9933,6 +9855,30 @@
    "t": "TEAM",
    "k": "insider",
    "p": 127.43
+  },
+  {
+   "d": "2026-12-23",
+   "t": "CMCT",
+   "k": "insider",
+   "p": 5.63
+  },
+  {
+   "d": "2026-12-23",
+   "t": "CMCT",
+   "k": "insider",
+   "p": 5.63
+  },
+  {
+   "d": "2026-12-23",
+   "t": "CMCT",
+   "k": "insider",
+   "p": 5.63
+  },
+  {
+   "d": "2026-12-23",
+   "t": "CMCT",
+   "k": "cluster",
+   "p": 5.63
   }
  ]
 }
