@@ -22190,30 +22190,26 @@
    "t": "HOOD",
    "k": "pm_up",
    "p": 79.14
+  },
+  {
+   "d": "2026-12-24",
+   "t": "GNRC",
+   "k": "intra_up",
+   "p": 239.55
+  },
+  {
+   "d": "2026-12-24",
+   "t": "TPR",
+   "k": "intra_up",
+   "p": 129.87
   }
  ],
  "pm_date": "2026-12-24",
  "intraday": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "tickers": [
-   "AMAT",
-   "AMD",
-   "CDNS",
-   "CIEN",
-   "COHR",
-   "CSGP",
-   "KEYS",
-   "KLAC",
-   "LITE",
-   "LRCX",
-   "LULU",
-   "MPWR",
-   "MRVL",
-   "Q",
-   "SNDK",
-   "SNPS",
-   "TER",
-   "VRT"
+   "GNRC",
+   "TPR"
   ]
  }
 }
