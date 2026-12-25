@@ -6003,54 +6003,6 @@
  ],
  "recent_buys": [
   {
-   "ticker": "NTB",
-   "owner": "Lynch Mark T",
-   "value": 156300.0,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "TISI",
-   "owner": "Roeder Clinton William",
-   "value": 275311.6,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "DGICA",
-   "owner": "DONEGAL MUTUAL INSURANCE CO",
-   "value": 176935.0,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "BORR",
-   "owner": "Vaaler Magnus",
-   "value": 913000.0,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "YSG",
-   "owner": "Yang Donghao",
-   "value": 153237.774,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "ECX",
-   "owner": "Shen Ziyu",
-   "value": 517872.08,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "NTHI",
-   "owner": "Heshmatpour Amir F",
-   "value": 144560.0,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
-   "ticker": "LAB",
-   "owner": "Casdin Partners Master Fund, L.P. & Casdin Eli & Casdin Capital, LLC & Casdin Partners GP, LLC & Casdin Private Growth Equity Fund II, L.P. & Casdin Private Growth Equity Fund II GP, LLC & Casdin Private Growth Equity Fund, L.P. & CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC",
-   "value": 829753.0,
-   "at": "2026-12-11T16:52:23.452726+00:00"
-  },
-  {
    "ticker": "API",
    "owner": "Zhao Bin",
    "value": 205576.49120000002,
