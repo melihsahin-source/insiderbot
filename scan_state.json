@@ -1,6 +1,6 @@
 {
  "sp500": {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "list": [
    [
     "MMM",
@@ -53,10 +53,6 @@
    [
     "ALB",
     "Albemarle Corporation"
-   ],
-   [
-    "ARE",
-    "Alexandria Real Estate Equities"
    ],
    [
     "ALGN",
@@ -389,6 +385,10 @@
    [
     "CHTR",
     "Charter Communications"
+   ],
+   [
+    "LNG",
+    "Cheniere Energy"
    ],
    [
     "CVX",
@@ -1283,10 +1283,6 @@
     "Morgan Stanley"
    ],
    [
-    "MOS",
-    "Mosaic Company (The)"
-   ],
-   [
     "MSI",
     "Motorola Solutions"
    ],
@@ -1577,6 +1573,10 @@
    [
     "ROK",
     "Rockwell Automation"
+   ],
+   [
+    "ROIV",
+    "Roivant Sciences"
    ],
    [
     "ROL",
@@ -2017,7 +2017,7 @@
   ]
  },
  "eod_date": "2026-12-28",
- "ah_date": "2026-12-24",
+ "ah_date": "2026-12-28",
  "signal_log": [
   {
    "d": "2026-09-23",
